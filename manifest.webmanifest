@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Thiên Đạo Luân Hồi: Ta Vạn Kiếp Tu Tiên",
+  "short_name": "Thiên Đạo Luân Hồi",
+  "description": "Game tu tiên luân hồi nhiều người chơi: tu luyện, phi thăng Hồng Hoang, tranh ngôi Thiên Đạo.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1d19",
+  "theme_color": "#13302a",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
